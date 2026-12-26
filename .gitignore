@@ -1,7 +1,20 @@
-# Audio pesante fuori dal repo
+# Le canzoni restano fuori dal repo: niente audio, video, MIDI o note dei brani.
+progetto/**
+!progetto/**/
+!progetto/**/.gitkeep
+
+# Sicurezza in più: nessun file audio o video in tutto il repo
 *.wav
+*.mp3
+*.m4a
+*.aac
+*.ogg
+*.flac
 *.aif
 *.aiff
-*.flac
-*.mov
+*.mid
+*.midi
 *.mp4
+*.mov
+*.mkv
+*.webm
