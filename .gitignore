@@ -1,0 +1,7 @@
+# Audio pesante fuori dal repo
+*.wav
+*.aif
+*.aiff
+*.flac
+*.mov
+*.mp4
